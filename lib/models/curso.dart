@@ -44,4 +44,10 @@ const List<Curso> cursosDemo = [
     horas: 60,
     descripcion: 'Diseño de casos de prueba y pruebas automatizadas.',
   ),
+  Curso(
+    nombre: 'Seguridad informática',
+    instructor: 'Carlos Mendoza',
+    horas: 80,
+    descripcion: 'Fundamentos de ciberseguridad y protección de redes.',
+  ),
 ];
